@@ -16,4 +16,4 @@ The directories in this repository contain the outputs generated directly by run
 * **`intrinsic/`**: Albedo (reflectance) and Shading (lighting) components extracted via Retinex-based decomposition ($I = A \times S$).
 
 ## Documentation
-* **`Project_Report.pdf`**: Detailed technical documentation, including the literature review, median-depth occlusion sorting novelty, and benchmarking analysis against baselines.
+* **`Research_Summary.pdf`**: Detailed technical documentation, including the literature review, median-depth occlusion sorting novelty, and benchmarking analysis against baselines.
